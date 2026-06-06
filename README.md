@@ -6,6 +6,11 @@ This repository features the implementation of the **Coder** & **SandboxExecutor
 
 ---
 
+## Demo Video
+Watch the system in action (dynamic node states, execution flows, and real-time confetti): [YouTube Demo Link](https://youtu.be/OdQm14Ofq4U)
+
+---
+
 ## What We Have Built
 
 ### 1. Coder & Sandbox Execution Pipeline ("Trust and Verify")
