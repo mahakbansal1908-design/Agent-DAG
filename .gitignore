@@ -1,0 +1,26 @@
+# Secrets — NEVER commit
+.env
+.env.local
+
+# Local runtime state — regenerated on each run
+code/state/
+code/sandbox/*.txt
+code/.venv/
+
+# Services
+gateway/gateway_v8.db
+gateway/.venv/
+
+# Dashboard
+dashboard/node_modules/
+
+# Build / cache artifacts
+**/__pycache__/
+**/*.pyc
+**/uv.lock
+**/.pytest_cache/
+
+# Editors
+.vscode/
+.idea/
+.DS_Store

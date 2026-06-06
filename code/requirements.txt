@@ -1,0 +1,9 @@
+mcp[cli]
+httpx
+ddgs
+tavily-python
+trafilatura
+lxml_html_clean
+python-dotenv
+pytest
+pytest-asyncio
